@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Shade Selector | Sephora Redesign</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#shade-selector">
+        Skip to shade selector
+    </a>
+
+    <header class="header">
+        <div class="promotion">
+            Discover your perfect foundation shade
+        </div>
+
+        <div class="header-content">
+            <span class="logo">SEPHORA</span>
+            <span class="project-label">
+                Accessibility Redesign
+            </span>
+        </div>
+
+        <div class="navigation">
+            Makeup &nbsp; · &nbsp; Face &nbsp; · &nbsp; Foundation
+        </div>
+    </header>
+
+    <main class="product-layout">
+
+        <section class="product-gallery" aria-label="Product image">
+            <img src="images/foundation.png"
+                 alt="Fenty Beauty Soft’Lit foundation bottle with a white pump"
+                 width="500" height="500">
+        </section>
+
+        <section class="product-information">
+
+            <p class="brand">Fenty Beauty by Rihanna</p>
+
+            <h1>Soft’Lit Naturally Luminous Hydrating Longwear Foundation</h1>
+
+            <p class="price">$44.00</p>
+            <p class="size">Size: 1.08 oz</p>
+
+            <section id="shade-selector"
+                     aria-labelledby="shade-heading"
+                     tabindex="-1">
+
+                <h2 id="shade-heading">Choose your shade</h2>
+
+                <p class="instructions">
+                    Browse foundation shades by number or undertone.
+                    Select a shade to confirm your choice.
+                </p>
+
+                <div class="filters">
+
+                    <div class="form-field">
+                        <label for="shade-search">Shade number</label>
+                        <input type="search"
+                               id="shade-search"
+                               placeholder="e.g. 345">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="undertone">Undertone</label>
+                        <select id="undertone">
+                            <option value="all">All undertones</option>
+                            <option value="Warm olive">Warm olive</option>
+                            <option value="Warm neutral">Warm neutral</option>
+                            <option value="Warm golden">Warm golden</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <p id="results-count" role="status"></p>
+
+                <fieldset>
+                    <legend>Available shades</legend>
+                    <div id="shade-grid" class="shade-grid"></div>
+                </fieldset>
+
+                <div class="selection-summary" role="status">
+                    <strong>Your selected shade</strong>
+                    <p id="selected-shade">345 — Warm olive</p>
+                </div>
+
+                <button type="button" id="basket-button">
+                    Add to Basket — $44.00
+                </button>
+
+                <p id="basket-message" role="status"></p>
+
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        Educational accessibility redesign.
+        Demonstration only. Not affiliated with Sephora.
+    </footer>
+
+</body>
+</html>
